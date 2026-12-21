@@ -1,0 +1,12 @@
+# Virtual environments
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Large NASA battery .mat datasets
+battery_data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
